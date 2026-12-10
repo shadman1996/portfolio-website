@@ -10,7 +10,7 @@
   <meta property="og:description" content="IT & MIS Specialist | Cybersecurity MS Candidate | Full Stack Developer" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <!-- Preload Theme Preference to prevent FOUC -->
   <script>
@@ -40,7 +40,7 @@
         <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
       
-      <div style="display: flex; align-items: center; gap: 16px;">
+      <div class="nav-controls">
         <button id="theme-toggle" class="theme-slider" aria-label="Toggle Theme">
           <span class="ts-text ts-dark">DARK</span>
           <div class="ts-pill"><div class="ts-knob"></div></div>
@@ -71,7 +71,7 @@
           <a href="#contact" class="btn btn-primary" id="hero-contact-btn">Get In Touch</a>
           <a href="#projects" class="btn btn-ghost" id="hero-projects-btn">View Projects</a>
           <a href="assets/Shadman_Ahsan_Resume.pdf" class="btn btn-outline" id="hero-resume-btn" download="Shadman_Ahsan_Resume.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
-          <button class="btn btn-primary" id="start-tour-btn" style="background: linear-gradient(135deg, #1e3a5f, #BE123C); box-shadow: 0 0 15px rgba(190,18,60,0.5);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 6px;"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>Audio Tour</button>
+          <button class="btn btn-tour" id="start-tour-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>Audio Tour</button>
         </div>
         <div class="hero-stats">
           <div class="stat">
@@ -145,14 +145,14 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               <span>Marshall, MN, USA</span>
             </div>
-            <div class="highlight-item">
+            <a href="tel:+15078503155" class="highlight-item highlight-link">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg>
               <span>+1 (507) 850-3155</span>
-            </div>
-            <div class="highlight-item">
+            </a>
+            <a href="mailto:shadman_ahsan@yahoo.com" class="highlight-item highlight-link">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
               <span>shadman_ahsan@yahoo.com</span>
-            </div>
+            </a>
             <div class="highlight-item">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               <span>Born September 26, 1996</span>
@@ -199,8 +199,8 @@
           <div class="timeline-date">May 2026 — Present</div>
           <div class="timeline-card glass">
             <div class="tl-header">
-              <a href="https://www.smsu.edu/" target="_blank" rel="noopener" class="tl-company-logo smsu" style="background: white; padding: 4px 6px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform 0.2s ease;">
-                <img src="assets/img/smsu-logo.png" alt="SMSU Logo" style="width: 100%; height: 100%; object-fit: contain;">
+              <a href="https://www.smsu.edu/" target="_blank" rel="noopener" class="tl-company-logo logo-pill smsu">
+                <img src="assets/img/smsu-logo.png" alt="SMSU Logo" />
               </a>
               <div>
                 <h3 class="tl-role">Graduate Assistant — Technology Resource Center (TRC)</h3>
@@ -226,7 +226,7 @@
           <div class="timeline-date">Sep 2023 — Mar 2025</div>
           <div class="timeline-card glass">
             <div class="tl-header">
-              <a href="https://hki.org" target="_blank" rel="noopener" class="tl-company-logo hki" style="background: transparent; padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform 0.2s ease;"><img src="assets/img/hki-logo.svg" alt="HKI Logo" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%; padding: 4px; background: white;"></a>
+              <a href="https://hki.org" target="_blank" rel="noopener" class="tl-company-logo logo-pill hki"><img src="assets/img/hki-logo.svg" alt="HKI Logo" /></a>
               <div>
                 <h3 class="tl-role">Management Information System Specialist</h3>
                 <p class="tl-company">Helen Keller International</p>
@@ -252,7 +252,7 @@
           <div class="timeline-date">Jun 2022 — Aug 2023</div>
           <div class="timeline-card glass">
             <div class="tl-header">
-              <a href="https://sajidafoundation.org/" target="_blank" rel="noopener" class="tl-company-logo sajida" style="background: transparent; padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform 0.2s ease;"><img src="assets/img/sajida-logo.png" alt="Sajida Logo" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%; padding: 4px; background: white;"></a>
+              <a href="https://sajidafoundation.org/" target="_blank" rel="noopener" class="tl-company-logo logo-pill sajida"><img src="assets/img/sajida-logo.png" alt="Sajida Logo" /></a>
               <div>
                 <h3 class="tl-role">Assistant Coordinator — MIS & IT</h3>
                 <p class="tl-company">Sajida Foundation</p>
@@ -278,7 +278,7 @@
           <div class="timeline-date">Jan 2022 — Jan 2023</div>
           <div class="timeline-card glass">
             <div class="tl-header">
-              <a href="https://accomium.com/" target="_blank" rel="noopener" class="tl-company-logo accomium" style="display:flex; align-items:center; justify-content:center; background: transparent; padding: 0; cursor: pointer; transition: transform 0.2s ease;"><svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="30.000000pt" height="30.000000pt" viewBox="0 0 900.000000 900.000000" preserveAspectRatio="xMidYMid meet"><g transform="translate(0.000000,900.000000) scale(0.100000,-0.100000)" fill="currentColor" stroke="none"><path d="M0 4500 l0 -4500 4500 0 4500 0 0 4500 0 4500 -4500 0 -4500 0 0 -4500z m4483 1524 c154 -34 313 -139 400 -266 35 -50 88 -162 192 -403 24 -55 87 -199 140 -320 53 -121 110 -249 125 -285 29 -69 94 -217 290 -665 67 -154 144 -329 170 -390 27 -60 81 -184 120 -275 101 -232 170 -389 186 -427 l14 -33 -697 0 -698 0 -42 93 c-23 50 -56 124 -74 162 -17 39 -57 126 -89 195 -108 239 -125 275 -156 340 l-32 65 -74 -155 c-42 -85 -103 -212 -136 -282 -53 -110 -71 -136 -134 -200 -41 -40 -99 -88 -130 -106 -359 -212 -814 -37 -945 363 -22 66 -26 99 -26 190 0 120 16 184 84 331 31 68 81 178 271 599 52 116 120 264 150 330 30 66 73 161 96 210 284 632 287 637 382 738 67 71 95 92 172 131 147 74 290 93 441 60z"></path></g></svg></a>
+              <a href="https://accomium.com/" target="_blank" rel="noopener" class="tl-company-logo accomium"><svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 900.000000 900.000000" preserveAspectRatio="xMidYMid meet"><g transform="translate(0.000000,900.000000) scale(0.100000,-0.100000)" fill="currentColor" stroke="none"><path d="M0 4500 l0 -4500 4500 0 4500 0 0 4500 0 4500 -4500 0 -4500 0 0 -4500z m4483 1524 c154 -34 313 -139 400 -266 35 -50 88 -162 192 -403 24 -55 87 -199 140 -320 53 -121 110 -249 125 -285 29 -69 94 -217 290 -665 67 -154 144 -329 170 -390 27 -60 81 -184 120 -275 101 -232 170 -389 186 -427 l14 -33 -697 0 -698 0 -42 93 c-23 50 -56 124 -74 162 -17 39 -57 126 -89 195 -108 239 -125 275 -156 340 l-32 65 -74 -155 c-42 -85 -103 -212 -136 -282 -53 -110 -71 -136 -134 -200 -41 -40 -99 -88 -130 -106 -359 -212 -814 -37 -945 363 -22 66 -26 99 -26 190 0 120 16 184 84 331 31 68 81 178 271 599 52 116 120 264 150 330 30 66 73 161 96 210 284 632 287 637 382 738 67 71 95 92 172 131 147 74 290 93 441 60z"></path></g></svg></a>
               <div>
                 <h3 class="tl-role">Software Developer</h3>
                 <p class="tl-company">Accomium</p>
@@ -301,7 +301,7 @@
           <div class="timeline-date">Aug 2021 — Dec 2021</div>
           <div class="timeline-card glass">
             <div class="tl-header">
-              <a href="https://cmed.com.bd/" target="_blank" rel="noopener" class="tl-company-logo cmed" style="background: transparent; padding: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform 0.2s ease;"><img src="assets/img/cmed-logo.jpg" alt="CMED Logo" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%; padding: 4px; background: white;"></a>
+              <a href="https://cmed.com.bd/" target="_blank" rel="noopener" class="tl-company-logo logo-pill cmed"><img src="assets/img/cmed-logo.jpg" alt="CMED Logo" /></a>
               <div>
                 <h3 class="tl-role">Software Quality Assurance</h3>
                 <p class="tl-company">CMED Health Limited <span>(Internship)</span></p>
@@ -898,8 +898,8 @@
         <div class="edu-card glass reveal">
           <div class="edu-badge current">Current</div>
           <div class="edu-header">
-            <a href="https://www.smsu.edu/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;height:52px;padding:4px 10px;border-radius:12px;background:white;box-shadow:0 2px 8px rgba(0,0,0,0.06);transition:transform 0.2s ease;">
-              <img src="assets/img/smsu-logo.png" alt="SMSU Logo" style="height:100%;max-width:160px;object-fit:contain;" />
+            <a href="https://www.smsu.edu/" target="_blank" rel="noopener" class="edu-logo-box edu-logo-wide">
+              <img src="assets/img/smsu-logo.png" alt="SMSU Logo" />
             </a>
           </div>
           <h3>Master of Science (MS)</h3>
@@ -919,8 +919,8 @@
 
         <div class="edu-card glass reveal">
           <div class="edu-header">
-            <a href="https://iub.ac.bd/" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:12px;overflow:hidden;background:white;flex-shrink:0;transition:transform 0.2s ease;">
-              <img src="assets/img/iub-logo.png" alt="IUB Logo" style="width:100%;height:100%;object-fit:contain;padding:4px;" />
+            <a href="https://iub.ac.bd/" target="_blank" rel="noopener" class="edu-logo-box">
+              <img src="assets/img/iub-logo.png" alt="IUB Logo" />
             </a>
           </div>
           <h3>Bachelor of Engineering (BE)</h3>
@@ -943,7 +943,9 @@
 
         <div class="edu-card glass reveal">
           <div class="edu-header">
-            <img src="assets/img/edu-logo.png" alt="Education" class="edu-logo" />
+            <div class="edu-logo-box edu-logo-wide">
+              <img src="assets/img/edu-logo.png" alt="Education" />
+            </div>
           </div>
           <h3>A'Level & O'Level</h3>
           <p class="edu-school">British Council / Merie Curie School</p>
@@ -952,8 +954,10 @@
         </div>
 
         <div class="edu-card glass reveal">
-          <div class="edu-header" style="margin-bottom:12px;">
-            <img src="assets/img/ged-logo.png" alt="GED Logo" style="width:60px;height:60px;object-fit:contain;border-radius:12px;background:white;padding:4px;" />
+          <div class="edu-header">
+            <div class="edu-logo-box">
+              <img src="assets/img/ged-logo.png" alt="GED Logo" />
+            </div>
           </div>
           <h3>General Educational Development (GED)</h3>
           <p class="edu-school">Mentors Education</p>
@@ -966,77 +970,77 @@
   </section>
 
   <!-- ===== REFERENCES ===== -->
-  <section class="section section-dark" id="references">
+  <section class="section" id="references">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-tag">Endorsements</span>
         <h2 class="section-title">Professional References</h2>
         <p class="section-sub">Trusted by professors and industry leadership across academia and international organizations.</p>
       </div>
-      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 24px;">
+      <div class="references-grid">
 
-        <div class="glass reveal" style="flex: 1 1 300px; max-width: 350px; min-width: 280px; padding: 28px; border-radius: 16px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--border-color);">
+        <div class="reference-card glass reveal">
           <div>
-            <div style="font-size: 1.8rem; margin-bottom: 12px;">🎓</div>
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; color: var(--text-primary);">Annamalai Alagappan</h3>
-            <p style="color: var(--accent); font-size: 0.92rem; font-weight: 600; margin-bottom: 6px;">Associate Professor of Computer Science</p>
-            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.5; margin-bottom: 16px;">Department of Mathematics & Computer Science<br>Southwest Minnesota State University</p>
+            <div class="ref-icon">🎓</div>
+            <h3 class="ref-name">Annamalai Alagappan</h3>
+            <p class="ref-role">Associate Professor of Computer Science</p>
+            <p class="ref-org">Department of Mathematics &amp; Computer Science<br />Southwest Minnesota State University</p>
           </div>
-          <div style="border-top: 1px solid var(--border-color); padding-top: 14px; font-size: 0.88rem; display: flex; flex-direction: column; gap: 8px;">
-            <a href="mailto:annamalai.alagappan@smsu.edu" style="color: var(--text-primary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> annamalai.alagappan@smsu.edu</a>
-            <a href="tel:+15075376288" style="color: var(--text-secondary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +1 (507) 537-6288</a>
+          <div class="ref-links">
+            <a href="mailto:annamalai.alagappan@smsu.edu" class="ref-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> annamalai.alagappan@smsu.edu</a>
+            <a href="tel:+15075376288" class="ref-link ref-phone"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +1 (507) 537-6288</a>
           </div>
         </div>
 
-        <div class="glass reveal" style="flex: 1 1 300px; max-width: 350px; min-width: 280px; padding: 28px; border-radius: 16px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--border-color);">
+        <div class="reference-card glass reveal">
           <div>
-            <div style="font-size: 1.8rem; margin-bottom: 12px;">💼</div>
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; color: var(--text-primary);">Jason Kingstrom</h3>
-            <p style="color: var(--accent); font-size: 0.92rem; font-weight: 600; margin-bottom: 6px;">TRC Manager</p>
-            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.5; margin-bottom: 16px;">Information Technology Services<br>Southwest Minnesota State University</p>
+            <div class="ref-icon">💼</div>
+            <h3 class="ref-name">Jason Kingstrom</h3>
+            <p class="ref-role">TRC Manager</p>
+            <p class="ref-org">Information Technology Services<br />Southwest Minnesota State University</p>
           </div>
-          <div style="border-top: 1px solid var(--border-color); padding-top: 14px; font-size: 0.88rem; display: flex; flex-direction: column; gap: 8px;">
-            <a href="mailto:jason.kingstrom@smsu.edu" style="color: var(--text-primary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> jason.kingstrom@smsu.edu</a>
-            <a href="tel:+15075376437" style="color: var(--text-secondary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +1 (507) 537-6437</a>
+          <div class="ref-links">
+            <a href="mailto:jason.kingstrom@smsu.edu" class="ref-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> jason.kingstrom@smsu.edu</a>
+            <a href="tel:+15075376437" class="ref-link ref-phone"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +1 (507) 537-6437</a>
           </div>
         </div>
 
-        <div class="glass reveal" style="flex: 1 1 300px; max-width: 350px; min-width: 280px; padding: 28px; border-radius: 16px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--border-color);">
+        <div class="reference-card glass reveal">
           <div>
-            <div style="font-size: 1.8rem; margin-bottom: 12px;">🌐</div>
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; color: var(--text-primary);">Rozena Begum</h3>
-            <p style="color: var(--accent); font-size: 0.92rem; font-weight: 600; margin-bottom: 6px;">Director Monitoring and Evaluation</p>
-            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.5; margin-bottom: 16px;">Monitoring, Evaluation, Accountability & Learning (MEAL)<br>Helen Keller International</p>
+            <div class="ref-icon">🌐</div>
+            <h3 class="ref-name">Rozena Begum</h3>
+            <p class="ref-role">Director Monitoring and Evaluation</p>
+            <p class="ref-org">Monitoring, Evaluation, Accountability &amp; Learning (MEAL)<br />Helen Keller International</p>
           </div>
-          <div style="border-top: 1px solid var(--border-color); padding-top: 14px; font-size: 0.88rem; display: flex; flex-direction: column; gap: 8px;">
-            <a href="mailto:RBegum@hki.org" style="color: var(--text-primary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> RBegum@hki.org</a>
-            <a href="tel:+8801713036797" style="color: var(--text-secondary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +880 1713-036797</a>
+          <div class="ref-links">
+            <a href="mailto:RBegum@hki.org" class="ref-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> RBegum@hki.org</a>
+            <a href="tel:+8801713036797" class="ref-link ref-phone"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +880 1713-036797</a>
           </div>
         </div>
 
-        <div class="glass reveal" style="flex: 1 1 300px; max-width: 350px; min-width: 280px; padding: 28px; border-radius: 16px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--border-color);">
+        <div class="reference-card glass reveal">
           <div>
-            <div style="font-size: 1.8rem; margin-bottom: 12px;">🏛️</div>
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; color: var(--text-primary);">Dr. Mahady Hasan, PhD</h3>
-            <p style="color: var(--accent); font-size: 0.92rem; font-weight: 600; margin-bottom: 6px;">Associate Professor &amp; Interim Dean</p>
-            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.5; margin-bottom: 16px;">Department of Computer Science &amp; Engineering (CSE)<br>Independent University, Bangladesh (IUB)</p>
+            <div class="ref-icon">🏛️</div>
+            <h3 class="ref-name">Dr. Mahady Hasan, PhD</h3>
+            <p class="ref-role">Associate Professor &amp; Interim Dean</p>
+            <p class="ref-org">Department of Computer Science &amp; Engineering (CSE)<br />Independent University, Bangladesh (IUB)</p>
           </div>
-          <div style="border-top: 1px solid var(--border-color); padding-top: 14px; font-size: 0.88rem; display: flex; flex-direction: column; gap: 8px;">
-            <a href="mailto:mahady@iub.edu.bd" style="color: var(--text-primary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> mahady@iub.edu.bd</a>
-            <a href="tel:+8801720110055" style="color: var(--text-secondary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +880 1720-110055</a>
+          <div class="ref-links">
+            <a href="mailto:mahady@iub.edu.bd" class="ref-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> mahady@iub.edu.bd</a>
+            <a href="tel:+8801720110055" class="ref-link ref-phone"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +880 1720-110055</a>
           </div>
         </div>
 
-        <div class="glass reveal" style="flex: 1 1 300px; max-width: 350px; min-width: 280px; padding: 28px; border-radius: 16px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--border-color);">
+        <div class="reference-card glass reveal">
           <div>
-            <div style="font-size: 1.8rem; margin-bottom: 12px;">📊</div>
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; color: var(--text-primary);">Geetasree Podder</h3>
-            <p style="color: var(--accent); font-size: 0.92rem; font-weight: 600; margin-bottom: 6px;">Technical &amp; MIS Lead</p>
-            <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.5; margin-bottom: 16px;">SUDIN Program<br>Sajida Foundation</p>
+            <div class="ref-icon">📊</div>
+            <h3 class="ref-name">Geetasree Podder</h3>
+            <p class="ref-role">Technical &amp; MIS Lead</p>
+            <p class="ref-org">SUDIN Program<br />Sajida Foundation</p>
           </div>
-          <div style="border-top: 1px solid var(--border-color); padding-top: 14px; font-size: 0.88rem; display: flex; flex-direction: column; gap: 8px;">
-            <a href="mailto:geetasree@sajida.org" style="color: var(--text-primary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> geetasree@sajida.org</a>
-            <a href="tel:+8801918112838" style="color: var(--text-secondary); text-decoration: none; display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +880 1918-112838</a>
+          <div class="ref-links">
+            <a href="mailto:geetasree@sajida.org" class="ref-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> geetasree@sajida.org</a>
+            <a href="tel:+8801918112838" class="ref-link ref-phone"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15h0v1.92z"/></svg> +880 1918-112838</a>
           </div>
         </div>
 
@@ -1045,7 +1049,7 @@
   </section>
 
   <!-- ===== CONTACT ===== -->
-  <section class="section" id="contact">
+  <section class="section section-dark" id="contact">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-tag">Reach Out</span>
@@ -1153,6 +1157,25 @@
       </div>
     </div>
   </footer>
+
+  <!-- Floating Audio Tour Player & Back to Top -->
+  <div class="tour-hud" id="tour-hud" aria-live="polite" hidden>
+    <div class="tour-hud-pulse"></div>
+    <div class="tour-hud-info">
+      <span class="tour-hud-step" id="tour-hud-step">Segment 1 / 7</span>
+      <strong class="tour-hud-title" id="tour-hud-title">Introduction</strong>
+    </div>
+    <button type="button" class="tour-hud-btn" id="tour-next-btn" aria-label="Next segment" title="Next section">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+    </button>
+    <button type="button" class="tour-hud-btn tour-hud-stop" id="tour-stop-btn" aria-label="Stop audio tour" title="Stop tour">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+    </button>
+  </div>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
 
   <script src="script.js"></script>
   <script src="admin.js"></script>
