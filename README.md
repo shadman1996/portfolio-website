@@ -1,6 +1,6 @@
 # 👨‍💻 Shadman Ahsan — Personal Portfolio
 
-> M.S. Cybersecurity (4.00 GPA) | Tier-3 Systems & IAM | Full-Stack Security Engineering
+> M.S. Cybersecurity | Tier-3 Systems & IAM | Full-Stack Security Engineering
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-blue?style=for-the-badge&logo=github)](https://shadman1996.github.io/portfolio-website)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
