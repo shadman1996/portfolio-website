@@ -60,7 +60,7 @@ Pushing to `main` automatically deploys the updated site to **GitHub Pages**.
 
 ## About
 
-**Shadman Ahsan** is a Cybersecurity & Tier-3 Systems Engineer and M.S. Cybersecurity candidate at Southwest Minnesota State University (Graduate Assistant, Technology Resource Center), with 5+ years of IT, MIS, IAM, and full-stack software engineering experience.
+**Shadman Ahsan** is a Cybersecurity & Tier-3 Systems Engineer and M.S. Cybersecurity candidate at Southwest Minnesota State University (Graduate Assistant, Technology Resource Center), with 4+ years of documented IT, MIS, IAM, and full-stack software engineering experience.
 
 - 📍 Marshall, Minnesota, USA
 - 🎓 M.S. Cybersecurity — Southwest Minnesota State University (2025–2027)
